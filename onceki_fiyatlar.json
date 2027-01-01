@@ -1,4 +1,34 @@
 {
+  "Erik Papaz": {
+    "min": 20.0,
+    "max": 20.0,
+    "birim": "kg"
+  },
+  "Üzüm Red globe": {
+    "min": 50.0,
+    "max": 80.0,
+    "birim": "kg"
+  },
+  "Karpuz": {
+    "min": 20.0,
+    "max": 25.0,
+    "birim": "kg"
+  },
+  "Limon": {
+    "min": 15.0,
+    "max": 60.0,
+    "birim": "Kg."
+  },
+  "Armut (Santamaria)": {
+    "min": 20.0,
+    "max": 65.0,
+    "birim": "Kg."
+  },
+  "Şeftali": {
+    "min": 20.0,
+    "max": 60.0,
+    "birim": "(kg)"
+  },
   "Mandalina": {
     "min": 15.0,
     "max": 40.0,
@@ -9,9 +39,9 @@
     "max": 30.0,
     "birim": "Kg."
   },
-  "Portakal Valencia": {
-    "min": 30.0,
-    "max": 70.0,
+  "Hünnap": {
+    "min": 25.0,
+    "max": 25.0,
     "birim": "kg"
   },
   "Hurma Trabzon": {
@@ -19,30 +49,15 @@
     "max": 100.0,
     "birim": "Kg."
   },
-  "Nektarin": {
-    "min": 10.0,
-    "max": 60.0,
-    "birim": "(kg)"
-  },
   "Üzüm (Siyah)": {
     "min": 30.0,
     "max": 45.0,
     "birim": "Kg."
   },
-  "Hünnap": {
-    "min": 25.0,
-    "max": 25.0,
-    "birim": "kg"
-  },
-  "Üzüm": {
-    "min": 20.0,
-    "max": 50.0,
-    "birim": "kg"
-  },
-  "Limon": {
-    "min": 162.0,
-    "max": 1260.0,
-    "birim": "Sandık"
+  "Kara Dut": {
+    "min": 80.0,
+    "max": 100.0,
+    "birim": "Kg."
   },
   "Portakal Sıkmalık": {
     "min": 35.0,
@@ -54,20 +69,20 @@
     "max": 70.0,
     "birim": "Kg."
   },
-  "İncir (Siyah)": {
-    "min": 30.0,
-    "max": 100.0,
-    "birim": "Kg"
-  },
-  "Erik": {
-    "min": 10.0,
-    "max": 50.0,
-    "birim": "Kg."
+  "Bluberry": {
+    "min": 100.0,
+    "max": 150.0,
+    "birim": "kğ"
   },
   "Kestane": {
     "min": 30.0,
     "max": 30.0,
     "birim": "kg"
+  },
+  "Erik": {
+    "min": 10.0,
+    "max": 50.0,
+    "birim": "Kg."
   },
   "Kiraz": {
     "min": 63.0,
@@ -94,6 +109,11 @@
     "max": 86.0,
     "birim": "Kg."
   },
+  "Portakal Valencia": {
+    "min": 30.0,
+    "max": 70.0,
+    "birim": "kg"
+  },
   "Kavun": {
     "min": 10.0,
     "max": 50.0,
@@ -104,14 +124,24 @@
     "max": 80.0,
     "birim": "Kg."
   },
+  "Nektarin": {
+    "min": 10.0,
+    "max": 60.0,
+    "birim": "(kg)"
+  },
+  "Üzüm": {
+    "min": 20.0,
+    "max": 50.0,
+    "birim": "kg"
+  },
   "Çilek": {
     "min": 60.0,
     "max": 210.0,
     "birim": "Kg."
   },
-  "Portakal Washington": {
-    "min": 40.0,
-    "max": 45.0,
+  "Erik Anjelika": {
+    "min": 35.0,
+    "max": 80.0,
     "birim": "kg"
   },
   "İncir (Beyaz)": {
@@ -119,15 +149,15 @@
     "max": 90.0,
     "birim": "Kg."
   },
+  "İncir (Siyah)": {
+    "min": 30.0,
+    "max": 100.0,
+    "birim": "Kg"
+  },
   "Armut (Deveci)": {
     "min": 10.0,
     "max": 70.0,
     "birim": "Kg."
-  },
-  "Erik Anjelika": {
-    "min": 35.0,
-    "max": 80.0,
-    "birim": "kg"
   },
   "Erik (Malta)": {
     "min": 25.0,
@@ -144,25 +174,15 @@
     "max": 120.0,
     "birim": "Kg."
   },
-  "Üzüm Red globe": {
+  "Kayısı Şekerpare": {
     "min": 50.0,
-    "max": 80.0,
+    "max": 50.0,
     "birim": "kg"
   },
   "Greyfurt": {
     "min": 30.0,
     "max": 50.0,
     "birim": "Kg."
-  },
-  "Şeftali": {
-    "min": 20.0,
-    "max": 60.0,
-    "birim": "(kg)"
-  },
-  "Kayısı Şekerpare": {
-    "min": 50.0,
-    "max": 50.0,
-    "birim": "kg"
   },
   "Kivi": {
     "min": 65.0,
@@ -179,19 +199,19 @@
     "max": 60.0,
     "birim": "Kg."
   },
-  "Kara Dut": {
-    "min": 80.0,
-    "max": 100.0,
-    "birim": "Kg."
+  "Mandalina Satsuma": {
+    "min": 35.0,
+    "max": 35.0,
+    "birim": "kg"
   },
   "Elma": {
     "min": 10.0,
     "max": 60.0,
     "birim": "Kg."
   },
-  "Mandalina Satsuma": {
-    "min": 35.0,
-    "max": 35.0,
+  "Portakal Washington": {
+    "min": 40.0,
+    "max": 45.0,
     "birim": "kg"
   },
   "Kızılcık": {
@@ -209,11 +229,6 @@
     "max": 240.0,
     "birim": "Kg."
   },
-  "Bluberry": {
-    "min": 100.0,
-    "max": 150.0,
-    "birim": "kğ"
-  },
   "Elma (Starking)": {
     "min": 20.0,
     "max": 50.0,
@@ -224,35 +239,25 @@
     "max": 25.0,
     "birim": "Kg."
   },
-  "Karpuz": {
-    "min": 20.0,
-    "max": 25.0,
-    "birim": "kg"
-  },
-  "Armut (Santamaria)": {
-    "min": 20.0,
-    "max": 65.0,
+  "Fasulye ayşe kadın": {
+    "min": 70.0,
+    "max": 70.0,
     "birim": "Kg."
   },
-  "Erik Papaz": {
-    "min": 20.0,
-    "max": 20.0,
-    "birim": "kg"
+  "Sarımsak Taze": {
+    "min": 13.0,
+    "max": 25.0,
+    "birim": "Demet"
   },
-  "Marul A.": {
-    "min": 12.0,
-    "max": 33.0,
-    "birim": "Adet"
-  },
-  "Pazı": {
+  "Turp Vezir": {
     "min": 25.0,
-    "max": 25.0,
-    "birim": "(Demet)"
-  },
-  "Lahana Bürüksel": {
-    "min": 60.0,
-    "max": 60.0,
+    "max": 30.0,
     "birim": "Kg."
+  },
+  "Semizotu": {
+    "min": 25.0,
+    "max": 45.0,
+    "birim": "(Demet)"
   },
   "Fasulye Çalı": {
     "min": 50.0,
@@ -262,6 +267,21 @@
   "Barbunya": {
     "min": 10.0,
     "max": 65.0,
+    "birim": "Kg."
+  },
+  "Marul A.": {
+    "min": 12.0,
+    "max": 33.0,
+    "birim": "Adet"
+  },
+  "Lahana Bürüksel": {
+    "min": 60.0,
+    "max": 60.0,
+    "birim": "Kg."
+  },
+  "Domates": {
+    "min": 15.0,
+    "max": 50.0,
     "birim": "Kg."
   },
   "Nane": {
@@ -274,15 +294,15 @@
     "max": 175.0,
     "birim": "Kg."
   },
-  "Domates": {
-    "min": 15.0,
-    "max": 50.0,
-    "birim": "Kg."
+  "Turp Siyah (kg)": {
+    "min": 10.0,
+    "max": 25.0,
+    "birim": "kg"
   },
-  "Kereviz": {
-    "min": 35.0,
-    "max": 50.0,
-    "birim": "Kg."
+  "Deniz börülcesi": {
+    "min": 50.0,
+    "max": 75.0,
+    "birim": "(demet)"
   },
   "Soğan Beyaz": {
     "min": 27.0,
@@ -294,30 +314,15 @@
     "max": 50.0,
     "birim": "Kg."
   },
-  "Dereotu": {
-    "min": 12.0,
-    "max": 20.0,
-    "birim": "Demet"
+  "Rozmerin": {
+    "min": 20.0,
+    "max": 24.0,
+    "birim": "kg"
   },
-  "Polorosso": {
-    "min": 9.0,
-    "max": 10.0,
-    "birim": "Adet"
-  },
-  "Soğan (Kırmızı)": {
-    "min": 15.0,
-    "max": 25.0,
+  "Kereviz": {
+    "min": 35.0,
+    "max": 50.0,
     "birim": "Kg."
-  },
-  "Yaprak Salamura": {
-    "min": 70.0,
-    "max": 70.0,
-    "birim": "Kg."
-  },
-  "Kuzukulağı": {
-    "min": 15.0,
-    "max": 20.0,
-    "birim": "(kg)"
   },
   "Lahana Kırmızı": {
     "min": 10.0,
@@ -329,20 +334,30 @@
     "max": 80.0,
     "birim": "Kg."
   },
-  "Fasulye Nazende": {
-    "min": 25.0,
-    "max": 90.0,
-    "birim": "kg"
+  "Dereotu": {
+    "min": 12.0,
+    "max": 20.0,
+    "birim": "Demet"
   },
-  "Şalgam": {
+  "Soğan (Kırmızı)": {
     "min": 15.0,
-    "max": 15.0,
-    "birim": "( kg)"
+    "max": 25.0,
+    "birim": "Kg."
+  },
+  "Yaprak Salamura": {
+    "min": 70.0,
+    "max": 70.0,
+    "birim": "Kg."
   },
   "Kabak Taze": {
     "min": 10.0,
     "max": 40.0,
     "birim": "Kg."
+  },
+  "Bal Kabağı": {
+    "min": 25.0,
+    "max": 85.0,
+    "birim": "Kg"
   },
   "Kekik": {
     "min": 15.0,
@@ -354,35 +369,15 @@
     "max": 25.0,
     "birim": "kg"
   },
-  "Domates Salkım": {
-    "min": 45.0,
+  "Domates Kokteyl": {
+    "min": 20.0,
     "max": 130.0,
     "birim": "KG"
   },
-  "Marul K.": {
-    "min": 20.0,
-    "max": 30.0,
-    "birim": "Adet"
-  },
-  "Endivyen": {
-    "min": 25.0,
-    "max": 60.0,
-    "birim": "(Adet)"
-  },
-  "Patates Eski": {
-    "min": 10.0,
-    "max": 35.0,
-    "birim": "Kg."
-  },
-  "Patlıcan Tophane": {
-    "min": 20.0,
-    "max": 60.0,
-    "birim": "Kg."
-  },
-  "Domates Salçalık": {
-    "min": 6.0,
-    "max": 20.0,
-    "birim": "KG"
+  "Fesleğen": {
+    "min": 15.0,
+    "max": 25.0,
+    "birim": "(Demet)"
   },
   "Biber Kaliforniya": {
     "min": 50.0,
@@ -394,20 +389,20 @@
     "max": 80.0,
     "birim": "Kg."
   },
-  "Soğan Taze": {
-    "min": 10.0,
+  "Marul K.": {
+    "min": 20.0,
     "max": 30.0,
-    "birim": "Demet"
+    "birim": "Adet"
   },
-  "Yer Elması": {
-    "min": 15.0,
-    "max": 20.0,
+  "Patates Eski": {
+    "min": 10.0,
+    "max": 35.0,
     "birim": "Kg."
   },
-  "Acur": {
-    "min": 10.0,
-    "max": 10.0,
-    "birim": "(kg)"
+  "Patlıcan Tophane": {
+    "min": 20.0,
+    "max": 60.0,
+    "birim": "Kg."
   },
   "Havuç": {
     "min": 15.0,
@@ -419,25 +414,20 @@
     "max": 18.0,
     "birim": "demet"
   },
-  "Salatalık Çıtır": {
-    "min": 16.0,
-    "max": 50.0,
-    "birim": "KG"
+  "Soğan Taze": {
+    "min": 10.0,
+    "max": 30.0,
+    "birim": "Demet"
   },
-  "Brokoli": {
-    "min": 35.0,
-    "max": 65.0,
+  "Yer Elması": {
+    "min": 15.0,
+    "max": 20.0,
     "birim": "Kg."
   },
-  "Lolorosso": {
+  "Pazı": {
     "min": 25.0,
-    "max": 39.95,
-    "birim": "(Adet)"
-  },
-  "Mantar": {
-    "min": 70.0,
-    "max": 145.0,
-    "birim": "Kg."
+    "max": 25.0,
+    "birim": "(Demet)"
   },
   "Domates Beef": {
     "min": 25.0,
@@ -447,6 +437,21 @@
   "Bezelye": {
     "min": 5.0,
     "max": 15.0,
+    "birim": "Kg."
+  },
+  "Brokoli": {
+    "min": 35.0,
+    "max": 65.0,
+    "birim": "Kg."
+  },
+  "Mantar": {
+    "min": 70.0,
+    "max": 145.0,
+    "birim": "Kg."
+  },
+  "Enginar": {
+    "min": 90.0,
+    "max": 90.0,
     "birim": "Kg."
   },
   "Roka": {
@@ -459,20 +464,10 @@
     "max": 26.68,
     "birim": "Kg."
   },
-  "Enginar": {
-    "min": 90.0,
-    "max": 90.0,
-    "birim": "Kg."
-  },
-  "Semizotu": {
-    "min": 25.0,
-    "max": 45.0,
-    "birim": "(Demet)"
-  },
-  "Lahana Beyaz": {
-    "min": 10.0,
+  "Kuzukulağı": {
+    "min": 15.0,
     "max": 20.0,
-    "birim": "Kg."
+    "birim": "(kg)"
   },
   "Patlıcan": {
     "min": 10.0,
@@ -482,6 +477,26 @@
   "Bamya": {
     "min": 100.0,
     "max": 100.0,
+    "birim": "Kg."
+  },
+  "Fasulye Nazende": {
+    "min": 25.0,
+    "max": 90.0,
+    "birim": "kg"
+  },
+  "Polorosso": {
+    "min": 9.0,
+    "max": 10.0,
+    "birim": "Adet"
+  },
+  "Lahana Beyaz": {
+    "min": 10.0,
+    "max": 20.0,
+    "birim": "Kg."
+  },
+  "Böğrülce": {
+    "min": 25.0,
+    "max": 35.5,
     "birim": "Kg."
   },
   "Maydanoz": {
@@ -499,25 +514,25 @@
     "max": 50.0,
     "birim": "Kg."
   },
+  "Şalgam": {
+    "min": 15.0,
+    "max": 15.0,
+    "birim": "( kg)"
+  },
   "Domates Cherry": {
     "min": 45.0,
     "max": 45.0,
     "birim": "Kg."
   },
-  "Böğrülce": {
-    "min": 25.0,
-    "max": 35.5,
-    "birim": "Kg."
-  },
-  "Turp Siyah (kg)": {
-    "min": 10.0,
-    "max": 25.0,
-    "birim": "kg"
-  },
   "Karnıbahar": {
     "min": 20.0,
     "max": 55.0,
     "birim": "Kg."
+  },
+  "Domates Salçalık": {
+    "min": 6.0,
+    "max": 20.0,
+    "birim": "KG"
   },
   "Reyhan": {
     "min": 15.0,
@@ -529,30 +544,20 @@
     "max": 39.0,
     "birim": "Kg."
   },
-  "Mısır": {
+  "Domates Salkım": {
+    "min": 45.0,
+    "max": 130.0,
+    "birim": "KG"
+  },
+  "Endivyen": {
+    "min": 25.0,
+    "max": 60.0,
+    "birim": "(Adet)"
+  },
+  "Acur": {
     "min": 10.0,
-    "max": 13.0,
-    "birim": "Adet"
-  },
-  "Rozmerin": {
-    "min": 20.0,
-    "max": 24.0,
-    "birim": "kg"
-  },
-  "Soğan (Kuru)": {
-    "min": 14.0,
-    "max": 35.0,
-    "birim": "Kg."
-  },
-  "Pırasa": {
-    "min": 10.0,
-    "max": 40.0,
-    "birim": "Kg."
-  },
-  "Deniz börülcesi": {
-    "min": 50.0,
-    "max": 75.0,
-    "birim": "(demet)"
+    "max": 10.0,
+    "birim": "(kg)"
   },
   "Biber Kıl Sivri": {
     "min": 20.0,
@@ -562,6 +567,21 @@
   "Biber Sivri": {
     "min": 10.0,
     "max": 70.0,
+    "birim": "Kg."
+  },
+  "Mısır": {
+    "min": 10.0,
+    "max": 13.0,
+    "birim": "Adet"
+  },
+  "Soğan (Kuru)": {
+    "min": 14.0,
+    "max": 35.0,
+    "birim": "Kg."
+  },
+  "Pırasa": {
+    "min": 10.0,
+    "max": 40.0,
     "birim": "Kg."
   },
   "Ispanak": {
@@ -579,35 +599,15 @@
     "max": 18.0,
     "birim": "Demet"
   },
-  "Domates Kokteyl": {
-    "min": 20.0,
-    "max": 130.0,
+  "Salatalık Çıtır": {
+    "min": 16.0,
+    "max": 50.0,
     "birim": "KG"
   },
-  "Marul G.": {
-    "min": 35.0,
-    "max": 35.0,
-    "birim": "Adet"
-  },
-  "Fesleğen": {
-    "min": 15.0,
-    "max": 25.0,
-    "birim": "(Demet)"
-  },
-  "Patates Taze": {
-    "min": 12.0,
-    "max": 29.0,
-    "birim": "Kg."
-  },
-  "Pancar": {
-    "min": 10.0,
-    "max": 40.0,
-    "birim": "Kg."
-  },
-  "Bal Kabağı": {
+  "Lolorosso": {
     "min": 25.0,
-    "max": 85.0,
-    "birim": "Kg"
+    "max": 39.95,
+    "birim": "(Adet)"
   },
   "Biber Üçburun": {
     "min": 40.0,
@@ -619,29 +619,34 @@
     "max": 80.0,
     "birim": "Kg."
   },
-  "Sarımsak Taze": {
-    "min": 13.0,
-    "max": 25.0,
-    "birim": "Demet"
+  "Marul G.": {
+    "min": 35.0,
+    "max": 35.0,
+    "birim": "Adet"
   },
-  "Turp Vezir": {
-    "min": 25.0,
-    "max": 30.0,
+  "Patates Taze": {
+    "min": 12.0,
+    "max": 29.0,
     "birim": "Kg."
   },
-  "Fasulye ayşe kadın": {
-    "min": 70.0,
-    "max": 70.0,
+  "Pancar": {
+    "min": 10.0,
+    "max": 40.0,
     "birim": "Kg."
+  },
+  "Lime": {
+    "min": 6.0,
+    "max": 110.0,
+    "birim": "kg"
   },
   "Hindistan Cevizi": {
     "min": 80.0,
     "max": 110.0,
     "birim": "(Adet)"
   },
-  "Mango": {
-    "min": 83.35,
-    "max": 83.35,
+  "Pomelo": {
+    "min": 50.0,
+    "max": 50.0,
     "birim": "Adet"
   },
   "Muz": {
@@ -654,25 +659,45 @@
     "max": 160.0,
     "birim": "(Adet)"
   },
-  "Zencefil": {
-    "min": 200.0,
-    "max": 240.0,
-    "birim": "Kg"
+  "Mango": {
+    "min": 83.35,
+    "max": 83.35,
+    "birim": "Adet"
   },
   "Avakado": {
     "min": 40.0,
     "max": 60.0,
     "birim": "adet"
   },
-  "Lime": {
-    "min": 6.0,
-    "max": 110.0,
-    "birim": "kg"
+  "Zencefil": {
+    "min": 200.0,
+    "max": 240.0,
+    "birim": "Kg"
   },
-  "Pomelo": {
-    "min": 50.0,
-    "max": 50.0,
-    "birim": "Adet"
+  "Hamsi Ege": {
+    "min": 75.0,
+    "max": 110.0,
+    "birim": "Kg"
+  },
+  "Hamsi Donmuş": {
+    "min": 71.0,
+    "max": 107.0,
+    "birim": "Kg"
+  },
+  "İthal Uskumru": {
+    "min": 6000.0,
+    "max": 6000.0,
+    "birim": "Koli"
+  },
+  "İstavrit": {
+    "min": 70.0,
+    "max": 120.0,
+    "birim": "Kg"
+  },
+  "Sardalya": {
+    "min": 75.0,
+    "max": 130.0,
+    "birim": "Kg"
   },
   "Hamsi (Marmara)": {
     "min": 70.0,
@@ -689,11 +714,6 @@
     "max": 730.0,
     "birim": "Kg"
   },
-  "İthal Uskumru": {
-    "min": 6000.0,
-    "max": 6000.0,
-    "birim": "Koli"
-  },
   "Kefal": {
     "min": 150.0,
     "max": 130.0,
@@ -704,44 +724,9 @@
     "max": 90.0,
     "birim": "Çift"
   },
-  "Hamsi Ege": {
-    "min": 75.0,
-    "max": 110.0,
-    "birim": "Kg"
-  },
-  "Hamsi Donmuş": {
-    "min": 71.0,
-    "max": 107.0,
-    "birim": "Kg"
-  },
-  "İstavrit": {
-    "min": 70.0,
-    "max": 120.0,
-    "birim": "Kg"
-  },
-  "Sardalya": {
-    "min": 75.0,
-    "max": 130.0,
-    "birim": "Kg"
-  },
   "Çıplak Mezgit": {
     "min": 125.0,
     "max": 166.0,
-    "birim": "Kg"
-  },
-  "Alabalık": {
-    "min": 150.0,
-    "max": 150.0,
-    "birim": "Kg"
-  },
-  "Somon": {
-    "min": 250.0,
-    "max": 350.0,
-    "birim": "Kg"
-  },
-  "Çipura Kültür": {
-    "min": 350.0,
-    "max": 500.0,
     "birim": "Kg"
   },
   "Levrek Kültür": {
@@ -749,14 +734,29 @@
     "max": 550.0,
     "birim": "Kg"
   },
-  "Norveç Somonu": {
-    "min": 475.0,
-    "max": 550.0,
+  "Alabalık": {
+    "min": 150.0,
+    "max": 150.0,
+    "birim": "Kg"
+  },
+  "Çipura Kültür": {
+    "min": 350.0,
+    "max": 500.0,
+    "birim": "Kg"
+  },
+  "Somon": {
+    "min": 250.0,
+    "max": 350.0,
     "birim": "Kg"
   },
   "İthal Kalamar": {
     "min": 2500.0,
     "max": 2500.0,
     "birim": "Koli"
+  },
+  "Norveç Somonu": {
+    "min": 475.0,
+    "max": 550.0,
+    "birim": "Kg"
   }
 }
